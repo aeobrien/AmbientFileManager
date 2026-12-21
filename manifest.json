@@ -1,7 +1,7 @@
 {
-  "capture_finished_at_utc": "2026-12-21T05:02:03Z",
-  "capture_started_at_utc": "2026-12-21T05:02:01Z",
-  "captured_at_utc": "2026-12-21T05:02:01Z",
+  "capture_finished_at_utc": "2026-12-21T07:02:08Z",
+  "capture_started_at_utc": "2026-12-21T07:02:07Z",
+  "captured_at_utc": "2026-12-21T07:02:07Z",
   "captured_byte_estimate": 364085,
   "captured_path_count": 55,
   "consistency_retry_count": 0,
